@@ -1,0 +1,350 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthcare Job Scam Check — Kenya</title>
+<style>
+  :root{
+    --bg:#f7f4ee; --paper:#fffdf8; --ink:#1c1a17; --muted:#6b6459;
+    --rule:#d9d2c4; --red:#a8322a; --red-bg:#fbeeec; --green:#2f6b3a;
+    --green-bg:#edf5ee; --amber:#8a5a00; --amber-bg:#fdf3df;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif; line-height:1.65;
+    padding:0 0 80px;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:0 24px}
+  header{
+    border-bottom:3px double var(--ink); padding:36px 0 22px; margin-bottom:8px;
+  }
+  .kicker{
+    font-family:'Courier New',monospace; font-size:11px; letter-spacing:2.5px;
+    text-transform:uppercase; color:var(--red); font-weight:bold;
+  }
+  h1{font-size:34px; line-height:1.15; margin:10px 0 8px; letter-spacing:-0.5px}
+  .dek{font-size:17px; color:var(--muted); font-style:italic; max-width:640px}
+  .meta{
+    font-family:'Courier New',monospace; font-size:11px; color:var(--muted);
+    margin-top:14px; letter-spacing:1px;
+  }
+
+  .alert{
+    background:var(--red-bg); border-left:5px solid var(--red);
+    padding:18px 22px; margin:28px 0; font-size:15px;
+  }
+  .alert b{color:var(--red)}
+
+  h2{
+    font-size:22px; margin:40px 0 12px; letter-spacing:-0.3px;
+    border-bottom:1px solid var(--rule); padding-bottom:8px;
+  }
+  h2 .num{
+    font-family:'Courier New',monospace; color:var(--red);
+    font-size:14px; margin-right:10px; vertical-align:2px;
+  }
+  p{margin:12px 0}
+  .quote{
+    background:var(--paper); border:1px solid var(--rule); border-left:4px solid var(--ink);
+    padding:14px 18px; margin:14px 0; font-family:'Courier New',monospace;
+    font-size:13px; color:#3a352d; white-space:pre-wrap;
+  }
+  .quote .src{
+    display:block; margin-top:8px; font-size:11px; color:var(--muted);
+    font-style:italic; font-family:Georgia,serif;
+  }
+  .flag{
+    display:grid; grid-template-columns:34px 1fr; gap:14px;
+    padding:16px 0; border-bottom:1px solid var(--rule);
+  }
+  .flag:last-child{border-bottom:none}
+  .flag .mark{
+    font-family:'Courier New',monospace; font-weight:bold; color:var(--red);
+    font-size:20px; line-height:1.2;
+  }
+  .flag h3{font-size:17px; margin-bottom:4px}
+  .flag p{font-size:14px; color:#443e35; margin:4px 0}
+  .flag .bad{
+    font-family:'Courier New',monospace; font-size:12px; color:var(--red);
+    background:var(--red-bg); padding:6px 10px; display:inline-block;
+    margin-top:6px; border-radius:2px;
+  }
+
+  .checklist{
+    background:var(--paper); border:1px solid var(--rule);
+    padding:6px 0; margin:18px 0;
+  }
+  .check{
+    display:flex; gap:14px; padding:14px 20px; border-bottom:1px solid var(--rule);
+    align-items:flex-start;
+  }
+  .check:last-child{border-bottom:none}
+  .check input{margin-top:4px; width:18px; height:18px; flex-shrink:0; accent-color:var(--green)}
+  .check label{cursor:pointer; font-size:14.5px}
+  .check .where{
+    display:block; font-family:'Courier New',monospace; font-size:11.5px;
+    color:var(--muted); margin-top:3px; word-break:break-word;
+  }
+
+  .contacts{
+    display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:18px 0;
+  }
+  .contact{
+    background:var(--paper); border:1px solid var(--rule); padding:14px 16px;
+  }
+  .contact .org{font-weight:bold; font-size:14px}
+  .contact .role{font-size:12px; color:var(--muted); margin:2px 0 6px}
+  .contact .how{
+    font-family:'Courier New',monospace; font-size:11.5px; color:#3a352d;
+    line-height:1.5;
+  }
+
+  .already{
+    background:var(--amber-bg); border-left:5px solid var(--amber);
+    padding:18px 22px; margin:28px 0;
+  }
+  .already h3{color:var(--amber); font-size:16px; margin-bottom:6px}
+  .already ol{margin:8px 0 0 20px; font-size:14px}
+  .already li{margin:6px 0}
+
+  .foot{
+    margin-top:44px; padding-top:18px; border-top:3px double var(--ink);
+    font-size:12.5px; color:var(--muted); font-family:'Courier New',monospace;
+    letter-spacing:0.5px;
+  }
+
+  .share{
+    display:flex; gap:10px; flex-wrap:wrap; margin:22px 0;
+  }
+  .share button{
+    background:var(--ink); color:var(--paper); border:none; padding:10px 18px;
+    font-family:'Courier New',monospace; font-size:12px; letter-spacing:1px;
+    cursor:pointer; border-radius:2px;
+  }
+  .share button:hover{background:#3a352d}
+  .share button.ghost{background:transparent; color:var(--ink); border:1px solid var(--ink)}
+
+  @media(max-width:640px){
+    h1{font-size:26px}
+    .contacts{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Public Advisory · Kenya</div>
+  <h1>Is this healthcare job advert real?</h1>
+  <div class="dek">A quick verification guide for the "Hospital Career Opportunities in Kenya" recruitment document currently circulating on WhatsApp and Facebook.</div>
+  <div class="meta">READ TIME: 4 MIN · SHARE FREELY · NO FEES, EVER</div>
+</header>
+
+<div class="alert">
+  <b>Bottom line:</b> legitimate hospitals and licensed recruiters in Kenya do <b>not</b> charge candidates to submit an application. If a "recruitment programme" asks you to pay an <b>activation fee</b>, a <b>registration fee</b>, or a <b>processing fee</b> before any interview, treat it as a scam until the employer and the regulator are verified independently.
+</div>
+
+<h2><span class="num">01</span>What the document actually says</h2>
+<p>These are direct quotes from the circulating advert. Read them slowly.</p>
+
+<div class="quote">"The programme uses a profession-based fee structure, starting at USD 40, with the applicable amount depending on the category and services provided."
+<span class="src">— "Profession-Based Application Activation Fees", paragraph 1</span></div>
+
+<div class="quote">"Any administrative or optional platform-service fee is separate from employment selection. Payment does not guarantee an interview, placement, or employment."
+<span class="src">— same section, bolded disclaimer</span></div>
+
+<h2><span class="num">02</span>Seven red flags, explained</h2>
+
+<div class="flag">
+  <div class="mark">1</div>
+  <div>
+    <h3>The applicant pays to apply</h3>
+    <p>Real recruiters are paid by the employer, not the candidate. A fee paid <em>by</em> the job-seeker <em>to</em> the recruiter is the defining feature of advance-fee fraud.</p>
+    <span class="bad">Money flows the wrong direction</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">2</div>
+  <div>
+    <h3>"Activation fee" is a payment-gateway term</h3>
+    <p>It describes unlocking a service after payment. It is not a term used in hiring. Its presence signals that the payment is the product — not the job.</p>
+    <span class="bad">Not a hiring word</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">3</div>
+  <div>
+    <h3>"Payment does not guarantee an interview, placement, or employment"</h3>
+    <p>This disclaimer exists to shield the operator from refund demands once the money is gone. Genuine recruiters don't need it because they don't take application money in the first place.</p>
+    <span class="bad">Pre-emptive refund shield</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">4</div>
+  <div>
+    <h3>No named employer, facility, or address</h3>
+    <p>Real vacancies name the hospital, the role, the county, and the closing date. "Various career opportunities in hospitals across Kenya" is written to catch as many fee-payers as possible, not to fill a specific post.</p>
+    <span class="bad">Unverifiable counterparty</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">5</div>
+  <div>
+    <h3>No regulator or licence number</h3>
+    <p>Kenyan private employment agencies must be licensed by the Ministry of Labour. Healthcare roles also implicate KMPDC, the Nursing Council of Kenya, the Pharmacy &amp; Poisons Board, and KMLTTB. None is cited.</p>
+    <span class="bad">No oversight body named</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">6</div>
+  <div>
+    <h3>"All categories, all levels, entry-level welcome"</h3>
+    <p>Surgeons, cleaners, pharmacists, and security guards in one advert? Real recruitment is role-specific. Blanket inclusiveness is a funnel for fees.</p>
+    <span class="bad">Too broad to be a real vacancy</span>
+  </div>
+</div>
+
+<div class="flag">
+  <div class="mark">7</div>
+  <div>
+    <h3>Vague "official recruitment channel"</h3>
+    <p>No URL, no email domain, no physical office. Legitimate adverts point to a verifiable employer domain or a licensed agency's registered address.</p>
+    <span class="bad">No way to verify</span>
+  </div>
+</div>
+
+<h2><span class="num">03</span>Verify before you pay — tick every box</h2>
+<p>Tick each box only when you have independently confirmed it. If any box stays unticked, do not send money.</p>
+
+<div class="checklist" id="checklist">
+  <div class="check">
+    <input type="checkbox" id="c1">
+    <label for="c1">The employer is named, and I found its official website myself (not via the advert's link).
+      <span class="where">Search the facility name + "official website" — check the domain, not the display name.</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c2">
+    <label for="c2">The recruiter is a licensed private employment agency, and I found it on the Ministry of Labour register.
+      <span class="where">labour.go.ke → Private Employment Agencies → licensed agency list</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c3">
+    <label for="c3">The professional council confirms the facility or practitioner is registered.
+      <span class="where">KMPDC (kmpdc.go.ke) · Nursing Council (nckenya.go.ke) · PPB (pharmacyboardkenya.org) · KMLTTB (kmlttb.org)</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c4">
+    <label for="c4">The advert states "NO APPLICATION FEE" in writing.
+      <span class="where">If it does not say this explicitly, assume a fee is coming.</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c5">
+    <label for="c5">The vacancy names the role, county, facility, and closing date.
+      <span class="where">Real adverts are specific. Vague adverts are fee funnels.</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c6">
+    <label for="c6">I called the facility's published landline and a human confirmed the vacancy exists.
+      <span class="where">Use the number on the official website — never a number from the advert.</span>
+    </label>
+  </div>
+  <div class="check">
+    <input type="checkbox" id="c7">
+    <label for="c7">No one has asked me for money, airtime, "facilitation", or a deposit.
+      <span class="where">Any request for payment before a signed offer letter is a stop signal.</span>
+    </label>
+  </div>
+</div>
+
+<h2><span class="num">04</span>If you have already paid</h2>
+<div class="already">
+  <h3>Act quickly — the first 48 hours matter</h3>
+  <ol>
+    <li><b>Preserve everything.</b> Screenshot the advert, the chat, the payment confirmation, the sender's number, and any receipt. Do not delete the conversation.</li>
+    <li><b>Report to the payment provider.</b> If you paid via M-Pesa, call Safaricom (100) and request a reversal / fraud report on the transaction. If via card, contact your bank and request a chargeback.</li>
+    <li><b>Report to the DCI.</b> Directorate of Criminal Investigations — Cybercrime Unit. File a report at your nearest police station and ask for an OB (Occurrence Book) number.</li>
+    <li><b>Report to the Ministry of Labour.</b> If the recruiter claims to be a private employment agency, report the unlicensed operator.</li>
+    <li><b>Warn your network.</b> Share this page in the same WhatsApp or Facebook group where you saw the advert.</li>
+  </ol>
+</div>
+
+<h2><span class="num">05</span>Where to report</h2>
+<div class="contacts">
+  <div class="contact">
+    <div class="org">DCI Cybercrime Unit</div>
+    <div class="role">Fraud, online scams, payment fraud</div>
+    <div class="how">Nearest police station · ask for OB number<br>dci.go.ke</div>
+  </div>
+  <div class="contact">
+    <div class="org">Ministry of Labour</div>
+    <div class="role">Unlicensed private employment agencies</div>
+    <div class="how">labour.go.ke<br>Private Employment Agencies desk</div>
+  </div>
+  <div class="contact">
+    <div class="org">Safaricom (M-Pesa)</div>
+    <div class="role">Transaction reversal / fraud report</div>
+    <div class="how">Call 100 or 200 from your Safaricom line</div>
+  </div>
+  <div class="contact">
+    <div class="org">Kenya Consumer Protection</div>
+    <div class="role">Consumer complaints, misleading adverts</div>
+    <div class="how">cak.go.ke · Competition Authority of Kenya</div>
+  </div>
+</div>
+
+<h2><span class="num">06</span>Share this</h2>
+<p>If this advert reached you, it reached hundreds of others. Send them this page before they pay.</p>
+<div class="share">
+  <button onclick="copyLink()">COPY LINK</button>
+  <button class="ghost" onclick="window.print()">PRINT / PDF</button>
+  <button class="ghost" onclick="shareWhatsApp()">SHARE ON WHATSAPP</button>
+</div>
+
+<div class="foot">
+  This advisory is informational and does not constitute legal advice. It reflects red flags visible in the circulating document itself. If you are a legitimate recruiter and believe you have been misrepresented, contact the Ministry of Labour.
+</div>
+
+</div>
+
+<script>
+function copyLink(){
+  navigator.clipboard.writeText(window.location.href).then(()=>{
+    const b = event.target;
+    const old = b.textContent;
+    b.textContent = 'COPIED ✓';
+    setTimeout(()=>b.textContent = old, 1800);
+  });
+}
+function shareWhatsApp(){
+  const text = encodeURIComponent(
+    '⚠️ Healthcare job advert in Kenya asking for a USD 40 "activation fee" — here is how to verify before you pay: ' +
+    window.location.href
+  );
+  window.open('https://wa.me/?text=' + text, '_blank');
+}
+// Persist checklist state so a user can come back
+document.querySelectorAll('#checklist input').forEach(cb=>{
+  const key = 'hcs_' + cb.id;
+  if(localStorage.getItem(key) === '1') cb.checked = true;
+  cb.addEventListener('change', ()=>{
+    localStorage.setItem(key, cb.checked ? '1' : '0');
+  });
+});
+</script>
+</body>
+</html>
